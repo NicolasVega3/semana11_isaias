@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\semana_11\ejer_1_sem11_pizarra\bin\Debug\ejer_1_sem11_pizarra.exe.config
+C:\Users\UPN\Desktop\semana_11\ejer_1_sem11_pizarra\bin\Debug\ejer_1_sem11_pizarra.exe
+C:\Users\UPN\Desktop\semana_11\ejer_1_sem11_pizarra\bin\Debug\ejer_1_sem11_pizarra.pdb
+C:\Users\UPN\Desktop\semana_11\ejer_1_sem11_pizarra\obj\Debug\ejer_1_sem11_pizarra.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\semana_11\ejer_1_sem11_pizarra\obj\Debug\ejer_1_sem11_pizarra.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\semana_11\ejer_1_sem11_pizarra\obj\Debug\ejer_1_sem11_pizarra.exe
+C:\Users\UPN\Desktop\semana_11\ejer_1_sem11_pizarra\obj\Debug\ejer_1_sem11_pizarra.pdb
+C:\Users\UPN\Desktop\semana_11\ejer_1_sem11_pizarra\obj\Debug\ejer_1_sem11_pizarra.exe.config
